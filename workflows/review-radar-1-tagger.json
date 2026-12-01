@@ -1,0 +1,286 @@
+{
+  "name": "Review Radar 1 - Tagger",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a1",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "PASTE_YOUR_GOOGLE_SHEET_URL_HERE",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Reviews",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "id": "a2",
+      "name": "Read all reviews",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Keep only rows that have review text but are not tagged yet.\n// Think of it as: 'pick up only the plates without a label'.\nreturn $input.all().filter(item =>\n  item.json['Review text'] && item.json.Tagged !== 'yes'\n);"
+      },
+      "id": "a3",
+      "name": "Keep untagged only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "a4",
+      "name": "One at a time",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Build the question we send to the AI for THIS one review.\nconst r = $json;\nconst prompt = `You are a product analyst at a cold-email SaaS company. Classify ONE customer review.\n\nProduct: ${r.Product}\nStar rating: ${r.Rating}\nReview: \"\"\"${r['Review text']}\"\"\"\n\nReturn ONLY a JSON object with these keys:\n- theme: exactly one of [Ease of use, Deliverability/Warm-up, Support, Billing, Pricing, Cancellation, Bugs/Reliability, Reporting/Analytics, Onboarding, Integrations, Account suspension, Plan changes, UI changes, Lock-in, Other]\n- sentiment: Positive, Mixed or Negative\n- summary: one sentence, max 20 words, in your own words\n- feature_request: the feature the reviewer asks for, or an empty string if none\n- churn_risk: High, Medium or Low (how likely this customer is to leave)`;\n\nreturn { json: { ...r, prompt } };"
+      },
+      "id": "a5",
+      "name": "Build prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ contents: [{ parts: [{ text: $json.prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } }) }}",
+        "options": {}
+      },
+      "id": "a6",
+      "name": "Ask Gemini",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1120,
+        400
+      ],
+      "retryOnFail": true,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// The AI answers inside candidates[0].content.parts[0].text as a JSON string.\n// We turn that string into real fields, and remember which sheet row it belongs to.\nconst text = $json.candidates?.[0]?.content?.parts?.[0]?.text || '{}';\nlet t;\ntry {\n  t = JSON.parse(text);\n} catch (e) {\n  t = { theme: 'Other', sentiment: '', summary: 'PARSE ERROR: ' + text.slice(0, 80), feature_request: '', churn_risk: '' };\n}\nconst row = $('Build prompt').item.json;\nreturn {\n  json: {\n    row_number: row.row_number,\n    Theme: t.theme,\n    Sentiment: t.sentiment,\n    Summary: t.summary,\n    'Feature request': t.feature_request,\n    'Churn risk': t.churn_risk,\n    Tagged: 'yes'\n  }\n};"
+      },
+      "id": "a7",
+      "name": "Read AI answer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1340,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "PASTE_YOUR_GOOGLE_SHEET_URL_HERE",
+          "mode": "url"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Reviews",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "row_number"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "a8",
+      "name": "Write labels to sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1560,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 5
+      },
+      "id": "a9",
+      "name": "Wait (free-tier limit)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1780,
+        400
+      ],
+      "webhookId": "review-radar-wait-1"
+    },
+    {
+      "parameters": {},
+      "id": "a10",
+      "name": "All done",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        900,
+        160
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Read all reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read all reviews": {
+      "main": [
+        [
+          {
+            "node": "Keep untagged only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep untagged only": {
+      "main": [
+        [
+          {
+            "node": "One at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "One at a time": {
+      "main": [
+        [
+          {
+            "node": "All done",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build prompt": {
+      "main": [
+        [
+          {
+            "node": "Ask Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask Gemini": {
+      "main": [
+        [
+          {
+            "node": "Read AI answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read AI answer": {
+      "main": [
+        [
+          {
+            "node": "Write labels to sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write labels to sheet": {
+      "main": [
+        [
+          {
+            "node": "Wait (free-tier limit)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait (free-tier limit)": {
+      "main": [
+        [
+          {
+            "node": "One at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

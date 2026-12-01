@@ -1,0 +1,106 @@
+Product,Source,Date,Rating,Theme,Sentiment,Summary (paraphrased),Source page
+ReachInbox,G2,2026-08-29,4.5,Ease of use,Positive,"Keeps campaigns, follow-ups and replies in one place and saves time. Minor occasional bugs.",https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-08-29,4.5,Ease of use,Positive,Scaling campaigns got simpler; likes the unified inbox. Wishes it helped find more leads.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-04-21,5,Reporting/Analytics,Mixed,"Strong at centralizing inboxes, domains and campaigns. Wants domain-level deliverability and sender-reputation insights.",https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-10-30,5,Support,Positive,Easy campaign setup; praises the support team and suggests they grow it.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-04-02,5,Ease of use,Positive,Takes the technical hassle out of cold email; clean navigation. Slows a little with very large data views.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-05-01,5,Onboarding,Mixed,Agency user for 2 years credits warm-up and inbox rotation for steady new clients. Says warm-up setup is hard for beginners; wants a guided setup wizard.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-06-18,5,Support,Positive,Long-time user; team answers every question and the product keeps improving.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-05-05,5,Bugs/Reliability,Mixed,"Simple, clean interface with inbox rotation. The unified inbox lacks a clear sent/delivered confirmation.",https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-07-04,4.5,Reporting/Analytics,Mixed,Quick setup and helpful warm-up. Wants more detailed campaign-level reporting.,https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,G2,2026-03-22,4,Reporting/Analytics,Mixed,"Easy multi-client, multi-inbox setup. Reporting is basic; automation and integrations trail more mature tools.",https://www.g2.com/products/outbox-lab-reachinbox/reviews
+ReachInbox,Trustpilot,2026-11-14,5,Support,Positive,Marketing agency user; fair price and a good team; came via a friend's referral.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-11-04,5,Support,Positive,Two-year user; support goes beyond expectations whenever issues come up.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-10-14,4,Ease of use,Positive,Recruitment agency; easy to run many campaigns and automate follow-ups without complexity.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-09-13,1,Cancellation,Negative,Says they cannot reach anyone to cancel; email only and no reply. Company replied it found no matching customer record.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-08-30,5,Integrations,Positive,Sending more emails; highlights the new GoHighLevel integration.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-08-30,5,Ease of use,Positive,SaaS founder; replaced manual work across separate inboxes as they scaled.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-08-28,5,Product updates,Positive,Says the 2.0 release made the platform smooth and on par with rivals.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-07-24,5,Multi-client/Agency,Positive,Runs outbound for 18 clients; workspaces keep clients separate and adding accounts is fast.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-07-22,1,Trust/Security,Negative,Accuses the company of misusing card data; the company publicly denied it.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-07-18,1,Affiliate program,Negative,Affiliate says commissions were withheld; company says they were ineligible under its rules.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-06-04,5,Onboarding,Positive,First proper outbound setup; connecting domains and inboxes was straightforward.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-02-25,5,Deliverability/Warm-up,Positive,Pre-warmed accounts let them skip the warm-up wait. Finds it a bit pricey.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2026-01-26,1,Trust/Security,Negative,Calls the company scammers; no details given.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-09-08,1,Bugs/Reliability,Negative,"Constant errors from day one; importing, exporting and deleting contacts fail; slow support.",https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-26,5,Pricing,Positive,"Chose it over Instantly; good results, good pricing, strong API and integrations.",https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-23,1,Plan changes (lifetime),Negative,Regrets buying the lifetime plan.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-18,1,Support,Negative,Found customer service very poor.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-16,1,Plan changes (lifetime),Negative,Lifetime plan came with hidden limits; account disabled without explanation; support unresponsive.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-11,1,Plan changes (lifetime),Negative,Lifetime access cut back weeks later under a fair-use policy they say was never disclosed; no refund.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-10,1,Support,Negative,No communication or follow-up after payment.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-10,1,Plan changes (lifetime),Negative,Upset by sudden changes to an 'unlimited' plan without notice.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-09,1,Account suspension,Negative,"Lifetime accounts locked after questioning the changes; lost emails, leads and setup.",https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-09,1,Account suspension,Negative,All of their lifetime accounts were closed.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-06-09,1,Plan changes (lifetime),Negative,Paid over $10k for lifetime plans; inbox caps added despite the 'unlimited' promise; accounts suspended without notice.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2025-04-24,1,Plan changes (lifetime),Negative,"Says the 'unlimited email accounts' claim was misleading after warming 1,500+ inboxes.",https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2024-12-18,1,Product quality,Negative,Found it limited and not really AI-driven.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2024-10-30,1,Onboarding,Negative,Hard to use; lost a week on variables; recommends Mailshake for hands-on setup help.,https://www.trustpilot.com/review/reachinbox.ai
+ReachInbox,Trustpilot,2024-07-17,1,Deliverability/Warm-up,Negative,Says status and health-score metrics are inaccurate and warm-up failed for new inboxes.,https://www.trustpilot.com/review/reachinbox.ai
+Instantly,Trustpilot,2026-11-23,1,Billing,Negative,Auto-renewal on by default; no way to remove a card; no refund despite not using it.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-19,1,Deliverability/Warm-up,Negative,Moved already-warmed domains in; all emails failed two days in a row.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-19,1,Support,Negative,Warm-up paused indefinitely on a workspace after an Outlook issue; support gave no ticket number.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-17,1,Pricing,Negative,Calls the VIP done-for-you service overpriced and poorly run.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-13,1,Cancellation,Negative,Could not find a way to cancel before renewal; chatbot steps didn't match the page.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-09,1,Lock-in,Negative,"Domains Instantly sets up for you stay owned by Instantly, locking you in; not clear at purchase.",https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-07,1,Billing,Negative,Shocked by how a billing-cycle change was charged.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-05,1,Billing,Negative,Upgraded minutes after buying; says they were double charged despite checking with support first.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-04,1,Billing,Negative,"Alleges a $3,400 charge and a disputed chargeback.",https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-02,1,Support,Negative,3-year customer spending about $1k a month says support now just quotes policy.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-29,1,UI changes,Negative,Recent updates made everyday tasks slower; warm-up has become unreliable.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-28,1,Product quality,Negative,Says the product didn't work as advertised and a refund was refused.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-11-04,1,Onboarding,Negative,Most of the 14-day trial was spent waiting for the AI setup to start sending.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-22,1,Pricing,Negative,"Larger company user: slow, buggy UI and every feature is upsold.",https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-21,1,Cancellation,Negative,Support repeatedly refused to cancel the subscription.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-20,1,Pricing,Negative,AI bot upsold features that needed further subscriptions; no refund.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-18,1,Pricing,Negative,Two plans with the same name and price; bought the wrong one and got no swap or refund.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-10-21,1,Deliverability/Warm-up,Negative,"Poor results after 1,000 emails with a clean setup; thinks the product is declining.",https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-07-25,4,Support,Mixed,Good product; support is slow and sometimes inaccurate.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-07-07,5,AI features,Positive,Help docs are strong; the AI sales agent stands out.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-07-07,5,Deliverability/Warm-up,Mixed,Good support; wants a shorter warm-up period.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-07-07,5,Lead data,Positive,Uses only the SuperSearch lead database; happy so far.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-06-27,4,Bugs/Reliability,Mixed,Does what it promises; occasional template and AI-reply bugs.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-06-26,5,Deliverability/Warm-up,Positive,Pre-warmed domains are a big help.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-06-18,5,Support,Positive,Names several support agents who were very helpful.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-06-17,5,Ease of use,Positive,New user; outreach is much easier and much is done for you.,https://www.trustpilot.com/review/instantly.ai
+Instantly,Trustpilot,2026-06-17,5,AI features,Positive,Strong automation and AI-assisted campaign creation.,https://www.trustpilot.com/review/instantly.ai
+Smartlead,Trustpilot,2026-11-12,4,Ease of use,Positive,Easy setup; runs campaigns across several markets.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-12,5,Product breadth,Positive,Sees it as the most complete all-in-one tool.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-11,1,Bugs/Reliability,Negative,"Email accounts deleted twice in a few months, losing past conversations.",https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-10,1,Deliverability/Warm-up,Negative,Says 300 domains were blacklisted before sending anything; had switched for price.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-09,1,Billing,Negative,Agency billed for undelivered mailbox orders through an add-on; contradictory support answers.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-05,1,Account suspension,Negative,Paid mailboxes warmed for 3 weeks were deleted the day before launch after a plan upgrade.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-05,1,Cancellation,Negative,Unable to unsubscribe for two weeks.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-04,5,Deliverability/Warm-up,Positive,Strong outreach and deliverability tool for agencies and in-house teams.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-04,5,Ease of use,Positive,Simple and covers the whole outbound process end to end.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-11-04,5,Ease of use,Positive,Non-technical founder found setup easy.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-10-31,1,Cancellation,Negative,Cancellation was turned into a pause and billing resumed automatically.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-10-28,1,Bugs/Reliability,Negative,"Bulk mailbox upload fires a test email per mailbox, flooding their inbox.",https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-10-27,5,Multi-client/Agency,Positive,Agency user; likes the steady stream of new features.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-10-16,1,Support,Negative,Hard to cancel; slow and unpleasant support.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-10-09,1,UI changes,Negative,Finds the new UI frustrating.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-09-29,1,Support,Negative,Product and support issues blocked a small launch.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-09-18,1,Support,Negative,Support very slow.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-09-18,4,Support,Positive,Easy targeted campaigns with mailboxes managed inside; good support.,https://www.trustpilot.com/review/smartlead.ai
+Smartlead,Trustpilot,2026-09-16,5,Ease of use,Positive,Experienced outbound user; says it fits how they actually work.,https://www.trustpilot.com/review/smartlead.ai
+Lemlist,Trustpilot,2026-11-20,5,Support,Positive,Praises lemwarm and outbound sequencing as well as support.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-11-20,5,Support,Positive,Support solves issues directly instead of pointing to help articles.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-11-19,5,Multichannel,Positive,Good for email plus LinkedIn; fast support.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-11-18,5,Pricing,Positive,Cost-effective multichannel tool.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-11-18,5,Support,Positive,Support escalated to the tech team and resolved the issue.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-11-17,5,Support,Positive,Timely and thorough support.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-10-23,1,Cancellation,Negative,Left after 6 months; unhappy with the cancellation process.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-10-22,5,Product updates,Positive,Fast support and frequent product updates.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-10-15,5,Support,Positive,"Support answers fast and checks the whole setup, not just the question.",https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-10-13,5,Support,Positive,"Professional, responsive support.",https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-10-08,5,Support,Positive,"AI bot first, with a human taking over when needed.",https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-09-25,5,Onboarding,Positive,Quick fix for a first-week issue.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-09-19,2,Pricing,Negative,"Product works, but says misleading pricing cost them $600+ a year.",https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-04-15,1,Support,Negative,Bug report left unresolved for days; lost work.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-02-19,1,Bugs/Reliability,Negative,Broken feature acknowledged but blamed on a third party while still charging.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-02-09,3,Pricing,Mixed,"Sees value, but pricing after trial credits run out is unclear.",https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-02-05,1,Pricing,Negative,UK price ends up higher than the US price shown.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2026-01-17,1,Ease of use,Negative,Multichannel workflows with conditions are too complex to set up.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2025-11-18,2,Onboarding,Negative,Waited a week for an onboarding call even after paying.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2025-10-03,2,Lead data,Negative,Lead database filters too weak for niche targeting.,https://www.trustpilot.com/review/lemlist.com
+Lemlist,Trustpilot,2025-09-05,1,Pricing,Negative,"Expensive, with a buggy UI.",https://www.trustpilot.com/review/lemlist.com
