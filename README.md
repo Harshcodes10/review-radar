@@ -6,6 +6,8 @@ I built this as a side project while applying for the Founder's Office role at O
 
 **Video walkthrough (90 sec):** [Watch on Google Drive](https://drive.google.com/file/d/1GY9oDACBIB8l1-u5tdG4WZTGYABtd0XY/view?usp=sharing)
 
+![The weekly brief email](screenshots/weekly-brief-email.png)
+
 
 ## Why
 
@@ -29,8 +31,12 @@ flowchart LR
 
 **Tagger** (`workflows/review-radar-1-tagger.json`): goes through every review that hasn't been labelled yet and asks Gemini for the theme, sentiment, any feature request, and how likely the customer is to leave. It writes the answers back into the same row and waits 5 seconds between reviews to stay inside the free Gemini limit.
 
+![Tagger workflow in n8n](screenshots/tagger-workflow.png)
+
 
 **Weekly Brief** (`workflows/review-radar-2-weekly-brief.json`): runs every Monday at 9 AM. It counts praise and complaints per product, splits recent reviews from older ones, hands the numbers to Gemini to write up, and emails the result.
+
+![Weekly Brief workflow in n8n](screenshots/weekly-brief-workflow.png)
 
 
 ## A few decisions worth explaining
